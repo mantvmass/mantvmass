@@ -15,11 +15,9 @@
 </p>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,ts,c,cmake&theme=light" />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,tailwind&theme=light" />
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,kafka,nginx&theme=light" />
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&theme=light" />
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,wasm,linux&theme=light" />
+  <img src="https://skillicons.dev/icons?i=rust,ts,c,cmake,react,tailwind,docker,kubernetes,kafka,nginx&theme=light&perline=10" />
+  <br>
+  <img src="https://cdn.simpleicons.org/clickhouse" height="48" hspace="5" /><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prometheus,grafana,wasm,linux&theme=light&perline=7" />
 </div>
 
 <br>
